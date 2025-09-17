@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Oficial | Roube um Brainrot</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-white font-sans">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-purple-600 to-pink-600 p-6 text-center shadow-lg">
+    <h1 class="text-3xl font-extrabold">🧠 Loja Oficial - Script Roube um Brainrot</h1>
+    <p class="mt-2 text-lg">Scripts premium para Roblox</p>
+  </header>
+
+  <!-- Produto -->
+  <main class="max-w-3xl mx-auto p-6">
+    <section class="bg-gray-900 rounded-2xl shadow-xl p-6 mb-8 text-center">
+      <h2 class="text-2xl font-bold mb-4">Script Exclusivo</h2>
+      <p class="text-gray-300 mb-6">Adquira o melhor script para o jogo <span class="font-semibold">Roube um Brainrot</span>.  
+      Rápido, seguro e atualizado.</p>
+      <div class="mb-6">
+        <span class="text-4xl font-extrabold text-green-400">R$ 44,00</span>
+      </div>
+      <a href="#pagamento" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-xl font-bold shadow-lg">Comprar Agora</a>
+    </section>
+
+    <!-- Pagamento -->
+    <section id="pagamento" class="bg-gray-900 rounded-2xl shadow-xl p-6 text-center">
+      <h2 class="text-2xl font-bold mb-4">Pagamento via Pix</h2>
+      <p class="text-gray-300 mb-4">Escaneie o QR Code abaixo ou copie a chave Pix.</p>
+      
+      <!-- QR Code -->
+      <div class="flex justify-center mb-6">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=00020126460014BR.GOV.BCB.PIX0124alisson.ass212@gmail.com52040000530398654044.005802BR5925Alisson%20de%20Oliveira%20da%20Si6009SAO%20PAULO62140510pDOzbbNeUv6304E757" 
+             alt="QR Code Pix" class="rounded-lg shadow-md border border-gray-700">
+      </div>
+
+      <!-- Chave Pix -->
+      <div class="bg-gray-800 p-4 rounded-xl shadow-md">
+        <p class="mb-2 font-semibold">Chave Pix:</p>
+        <input id="pixKey" value="00020126460014BR.GOV.BCB.PIX0124alisson.ass212@gmail.com52040000530398654044.005802BR5925Alisson de Oliveira da Si6009SAO PAULO62140510pDOzbbNeUv6304E757" 
+               readonly class="w-full bg-gray-700 text-sm p-2 rounded-lg text-green-400 font-mono">
+        <button onclick="copyPix()" class="mt-3 bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg font-bold">Copiar Chave</button>
+      </div>
+    </section>
+
+    <!-- Instruções -->
+    <section class="bg-gray-900 rounded-2xl shadow-xl p-6 mt-8 text-center">
+      <h2 class="text-2xl font-bold mb-4">Após o Pagamento</h2>
+      <p class="text-gray-300">
+        Envie o comprovante no Instagram 
+        <a href="https://instagram.com/buteco_do_steal.brainrot" target="_blank" class="text-pink-500 font-semibold">@buteco_do_steal.brainrot</a>  
+        e você receberá o produto pelo o instagram imediatamente.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 p-6 mt-10 text-center text-gray-400">
+    <p>© 2025 Loja Oficial - Script Roube um Brainrot</p>
+  </footer>
+
+  <!-- Script para copiar Pix -->
+  <script>
+    function copyPix() {
+      const pixKey = document.getElementById("pixKey");
+      pixKey.select();
+      pixKey.setSelectionRange(0, 99999);
+      document.execCommand("copy");
+      alert("Chave Pix copiada com sucesso!");
+    }
+  </script>
+
+</body>
+</html>
